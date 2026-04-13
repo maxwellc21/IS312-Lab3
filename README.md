@@ -2,7 +2,9 @@
 
 ## 👥 Team Members
 - Member 1: John Doe  
+
 - Member 2: Jane Smith  
+- Memeber 3: sOMEONE ELSE
 
 ---
 
